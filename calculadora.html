@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora — Trote Solidário 2026</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="menu">
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <div class="menu-container">
+        <a href="index.html" class="menu-logo">Trote 2026</a>
+        <label for="nav-toggle" class="nav-hamburger" aria-label="Abrir menu">&#9776;</label>
+        <ul class="lista">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="introducao.html">Introdução</a></li>
+            <li><a href="formato.html">Formato</a></li>
+            <li><a href="equipes.html">Equipes</a></li>
+            <li><a href="provas.html">Provas e Metas</a></li>
+            <li><a href="integracao.html">Integração</a></li>
+            <li><a href="cronograma.html">Cronograma</a></li>
+            <li><a href="calculadora.html">Calculadora</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header class="page-banner">
+    <h1>🧮 Calculadora de Pontos</h1>
+    <p>Simule a pontuação da sua equipe em tempo real</p>
+</header>
+
+<main class="principal">
+
+    <div class="calc-grid">
+
+        <div class="calc-panel">
+            <h3>Metas da Equipe</h3>
+
+            <div class="form-group">
+                <label for="cor">Cor da equipe</label>
+                <select id="cor">
+                    <option value="amarela">Amarela — Comunicação Social</option>
+                    <option value="cinza">Cinza — Psicologia</option>
+                    <option value="laranja">Laranja — Letras</option>
+                    <option value="marrom">Marrom — Medicina</option>
+                    <option value="preta">Preta — Eng. de Software</option>
+                    <option value="rosa">Rosa — Ciências Contábeis</option>
+                    <option value="roxo">Roxo — Eng. Civil e de Produção</option>
+                    <option value="verde">Verde — Ciências da Computação</option>
+                    <option value="vermelho">Vermelho — Administração</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="kitAlimentacao">Kit Alimentação (qtd. de kits completos)</label>
+                <input type="number" id="kitAlimentacao" min="0" value="0">
+            </div>
+
+            <div class="form-group">
+                <label for="qtdeLatas">Suplemento (qtd. de latas)</label>
+                <input type="number" id="qtdeLatas" min="0" value="0">
+            </div>
+
+            <div class="form-group">
+                <label for="qtdeLeites">Leite (qtd. de litros)</label>
+                <input type="number" id="qtdeLeites" min="0" value="0">
+            </div>
+
+            <div class="form-group">
+                <label for="qtdeSangue">Doação de Sangue (qtd. de doadores)</label>
+                <input type="number" id="qtdeSangue" min="0" value="0">
+            </div>
+        </div>
+
+        <div class="calc-panel">
+            <h3>Itens Avulsos</h3>
+
+            <div class="form-group">
+                <label for="qtdeArroz">Arroz 5kg — 10 pts cada</label>
+                <input type="number" id="qtdeArroz" min="0" value="0">
+            </div>
+
+            <div class="form-group">
+                <label for="qtdeFeijao">Feijão 2kg — 8 pts cada</label>
+                <input type="number" id="qtdeFeijao" min="0" value="0">
+            </div>
+
+            <div class="form-group">
+                <label for="qtdeOleo">Óleo de Soja — 4 pts cada</label>
+                <input type="number" id="qtdeOleo" min="0" value="0">
+            </div>
+
+            <div class="form-group">
+                <label for="qtdeMacarrao">Macarrão 500g — 2 pts cada</label>
+                <input type="number" id="qtdeMacarrao" min="0" value="0">
+            </div>
+        </div>
+
+    </div>
+
+    <div class="calc-action">
+        <button class="btn-calcular" onclick="calcular()">Calcular Pontuação Total da Equipe</button>
+        <div id="resultado" class="resultado-box">Pontuação total: 0 pontos</div>
+    </div>
+
+</main>
+
+<footer class="rodape">
+    <p>Coordenação Trote Solidário 2026 — trotesolidario@facef.br</p>
+    <p>Uni-FACEF — Centro Universitário Municipal de Franca</p>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>
